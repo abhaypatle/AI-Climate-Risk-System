@@ -1,0 +1,10 @@
+district,year,flood_severity
+Nagpur,2020,20
+Nagpur,2021,40
+Nagpur,2022,35
+Pune,2020,10
+Pune,2021,15
+Pune,2022,20
+Mumbai,2020,80
+Mumbai,2021,90
+Mumbai,2022,85

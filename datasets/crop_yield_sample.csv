@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    full_name VARCHAR(100) NOT NULL,
+    email VARCHAR(120) UNIQUE NOT NULL,
+    hashed_password VARCHAR(255) NOT NULL,
+    role VARCHAR(30) DEFAULT 'farmer',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS prediction_history (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_email VARCHAR(120),
+    location VARCHAR(100),
+    crop_type VARCHAR(100),
+    flood_risk FLOAT,
+    drought_risk FLOAT,
+    heatwave_risk FLOAT,
+    crop_yield_risk FLOAT,
+    overall_risk FLOAT,
+    risk_level VARCHAR(30),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
